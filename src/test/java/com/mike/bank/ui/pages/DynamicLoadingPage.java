@@ -37,4 +37,8 @@ public class DynamicLoadingPage extends BasePage {
 
         waitForInvisible(loadingIndicator);
     }
+
+    /*public boolean isFinishTextPresent(){
+
+    }*/
 }
